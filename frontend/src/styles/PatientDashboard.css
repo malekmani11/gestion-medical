@@ -1,0 +1,34 @@
+.patient-dashboard {
+  max-width: 1000px;
+}
+
+.patient-dashboard h1 {
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 30px;
+}
+
+.patient-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.patient-cards .card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+
+.patient-cards .card:hover {
+  transform: translateY(-5px);
+}
+
+.patient-cards h3 {
+  margin-bottom: 10px;
+}

@@ -1,0 +1,78 @@
+.factures-page {
+  padding: 30px;
+}
+
+.factures-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.btn-add {
+  background: #4f8cff;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.btn-add:hover {
+  background: #3b74e6;
+}
+
+.empty-state {
+  background: #f8fafc;
+  border: 2px dashed #cbd5e1;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  color: #475569;
+}
+
+.empty-state span {
+  display: block;
+  margin-top: 8px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.factures-table {
+  width: 100%;
+  background: white;
+  border-radius: 10px;
+  border-collapse: collapse;
+  overflow: hidden;
+}
+
+.factures-table th,
+.factures-table td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+.factures-table th {
+  background: #f1f5f9;
+  text-align: left;
+  font-weight: 600;
+}
+
+/* STATUT */
+.status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status.paid {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status.unpaid {
+  background: #fee2e2;
+  color: #991b1b;
+}

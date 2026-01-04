@@ -1,0 +1,33 @@
+.patient-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.patient-sidebar {
+  width: 240px;
+  background: #1f2937;
+  color: white;
+  padding: 20px;
+}
+
+.patient-sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.patient-sidebar a {
+  display: block;
+  color: #d1d5db;
+  text-decoration: none;
+  margin-bottom: 12px;
+}
+
+.patient-sidebar a.active {
+  color: white;
+  font-weight: bold;
+}
+
+.patient-content {
+  flex: 1;
+  padding: 30px;
+}

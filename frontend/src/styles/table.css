@@ -1,0 +1,28 @@
+.actions-cell {
+  display: flex;
+  gap: 10px;
+}
+
+.action-pill {
+  border: none;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  background: #f1f5f9;
+  color: #334155;
+  transition: background 0.2s ease;
+}
+
+.action-pill:hover {
+  background: #e2e8f0;
+}
+
+.action-pill.view {
+  color: #1d4ed8;
+}
+
+.action-pill.edit {
+  color: #15803d;
+}

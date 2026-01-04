@@ -1,0 +1,30 @@
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+  padding-top: 64px; /* espace réservé au navbar fixe */
+}
+
+.admin-sidebar {
+  width: 220px;
+  background: #1e293b;
+  color: white;
+
+  padding: 20px;
+  padding-top: 30px; /* ✅ AJOUTE ÇA */
+}
+
+.admin-sidebar a {
+  display: block;
+  color: white;
+  margin: 12px 0;
+  text-decoration: none;
+}
+
+.admin-content {
+  flex: 1;
+  background: transparent;
+  overflow-y: auto;       /* ✅ SCROLL ICI */
+  padding: 20px;
+
+  height: calc(100vh - 64px); /
+}

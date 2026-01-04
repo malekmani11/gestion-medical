@@ -1,0 +1,60 @@
+.admin-container {
+  display: flex;
+  height: calc(100vh - 64px); /* hauteur exacte */
+  overflow: hidden;
+}
+
+
+/* ===== SIDEBAR ===== */
+.admin-sidebar {
+  width: 240px;
+  background-color: #1f2a37;
+  color: #fff;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* TITRE ROLE */
+.admin-sidebar h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+/* LIENS */
+.admin-sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  font-size: 15px;
+
+  transition: all 0.2s ease;
+}
+
+/* HOVER */
+.admin-sidebar a:hover {
+  background-color: #334155;
+  color: #fff;
+}
+
+/* ACTIVE (NavLink) */
+.admin-sidebar a.active {
+  background-color: #2563eb;
+  color: #fff;
+  font-weight: 500;
+}
+
+/* ===== CONTENT ===== */
+.admin-content {
+  flex: 1;
+  padding: 30px;
+  background: #f8fafc;
+}

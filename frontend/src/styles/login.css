@@ -1,0 +1,123 @@
+/* ===== RESET GLOBAL ===== */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden; /* 🔥 évite la zone blanche */
+}
+
+/* ===== PAGE LOGIN ===== */
+.login-page {
+  min-height: 100vh;
+  width: 100vw; /* 🔥 prend toute la largeur écran */
+  background: linear-gradient(135deg, #a5c9ff, #d7f5e9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== CARD ===== */
+.login-card {
+  width: 100%;
+  max-width: 900px;     /* 🔥 responsive */
+  height: 480px;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* ===== LEFT PART ===== */
+.login-left {
+  flex: 1;
+  background: linear-gradient(160deg, #4f8cff, #6fdac3);
+  color: white;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-left h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.login-left p {
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.login-left img {
+  width: 200px;
+  margin-top: auto;
+}
+
+/* ===== RIGHT PART ===== */
+.login-right {
+  flex: 1;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-right h2 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.login-right form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-right input {
+  margin-bottom: 20px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.login-right input:focus {
+  outline: none;
+  border-color: #4f8cff;
+}
+
+.login-right button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #4f8cff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-right button:hover {
+  background: #3a6edc;
+}
+
+.signup-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+}
+
+.signup-link {
+  color: #4f8cff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+  color: #3a6edc;
+}
+

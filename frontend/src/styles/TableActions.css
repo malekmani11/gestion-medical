@@ -1,0 +1,95 @@
+/* ===== ACTION BUTTONS ===== */
+.action-group {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Voir */
+.btn-view {
+  background-color: #6b7280;
+}
+
+/* Modifier */
+.btn-edit {
+  background-color: #2563eb;
+}
+
+/* Supprimer */
+.btn-delete {
+  background-color: #dc2626;
+}
+
+/* Statut badge */
+.badge {
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: white;
+  font-weight: 500;
+}
+
+.badge-paid {
+  background-color: #16a34a;
+}
+
+.badge-unpaid {
+  background-color: #dc2626;
+}
+
+/* Hover effects */
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* Boutons actions */
+.action-btn {
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  color: white;
+  margin-right: 6px;
+}
+
+.btn-view {
+  background: #6b7280;
+}
+
+.btn-edit {
+  background: #2563eb;
+}
+
+.btn-delete {
+  background: #dc2626;
+}
+
+.btn-toggle {
+  background: #0ea5e9;
+}
+
+/* Badge statut */
+.status-badge {
+  padding: 5px 10px;
+  border-radius: 12px;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-paid {
+  background: #16a34a;
+}
+
+.status-unpaid {
+  background: #dc2626;
+}
